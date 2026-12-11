@@ -36,6 +36,7 @@ public class TaskService {
             throw new InvalidTaskDataException("Название задачи не должно быть пустым");
         }
 
+        System.out.println("TEMPORARY NEGATIVE GATE DEFECT");
         log.debug("Creating task with priority={}", priority);
         String normalizedTitle = title.trim();
         String normalizedDescription = description == null ? "" : description.trim();
